@@ -1,6 +1,4 @@
-\<div align="center">
-
-# 🎓 JIT's Faculty Live Locator
+#🎓 JIT's Faculty Live Locator
 
 ### A Real-Time Indoor Faculty Tracking & Campus Navigation System
 
@@ -17,7 +15,6 @@
 📍 Jhulelal Institute of Technology, Nagpur
 📅 August 2024 – May 2025
 
-\</div>
 
 ---
 
