@@ -6,12 +6,13 @@
 
 **Find Your Faculty. Save Your Time. Navigate Smarter.**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Project-Academic-blue?style=for-the-badge](https://img.shields.io/badge/Project-Academic-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Stack-MERN-green?style=for-the-badge](https://img.shields.io/badge/Stack-MERN-green?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Mapping-Leaflet.js-brightgreen?style=for-the-badge](https://img.shields.io/badge/Mapping-Leaflet.js-brightgreen?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/IoT-RFID-orange?style=for-the-badge](https://img.shields.io/badge/IoT-RFID-orange?style=for-the-badge)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Project-Academic-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Stack-MERN-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Mapping-Leaflet.js-brightgreen?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/IoT-RFID-orange?style=for-the-badge" />
+</p>
+
 
 📍 Jhulelal Institute of Technology, Nagpur
 📅 August 2024 – May 2025
