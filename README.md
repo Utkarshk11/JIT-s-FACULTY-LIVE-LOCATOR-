@@ -1,4 +1,4 @@
-#🎓 JIT's Faculty Live Locator
+# 🎓 JIT's Faculty Live Locator
 
 ### A Real-Time Indoor Faculty Tracking & Campus Navigation System
 
